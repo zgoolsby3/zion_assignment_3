@@ -1,5 +1,5 @@
 
-student_name = "YourName"  
+student_name = zion
 current_gpa = 3.2          
 study_hours = 25           
 social_points = 50         
